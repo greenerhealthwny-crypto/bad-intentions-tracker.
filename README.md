@@ -32,7 +32,7 @@ endpoint/
 ## Setup after copying into the new repo
 
 1. **Pages:** Settings → Pages → Deploy from a branch → `main` / `/docs`.
-2. **Edit config** at the top of `docs/app.js`. `startDate` and `goalDate` default to the first data day, plus enough weeks to gain 57 lb at 5 lb/week (12 weeks). Set real dates if you have them.
+2. **Edit config** at the top of `docs/app.js`. `startDate` is 2026-10-04 and `goalDate` is 2027-07-08. If either is null, it falls back to the first data day, plus enough weeks to gain 57 lb at 5 lb/week.
 3. **Workflow permissions:** Settings → Actions → General → Workflow permissions → "Read and write".
 4. **Receiving endpoint (Cloudflare Workers free tier):**
    ```sh

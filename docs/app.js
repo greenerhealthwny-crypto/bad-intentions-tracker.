@@ -12,7 +12,7 @@
     // 'YYYY-MM-DD'. null = first day that has data.
     startDate: '2026-10-04',
     // 'YYYY-MM-DD'. null = startDate + enough weeks to hit the goal at weeklyTargetLb.
-    goalDate: '2026-12-27', // 12 weeks after the start
+    goalDate: '2027-07-08', // Steven's birthday
     // Where the published data lives, tried in order. GitHub Pages serves /docs,
     // so the sync workflow copies public data into docs/data/.
     dataBases: ['data/', '../data/'],
