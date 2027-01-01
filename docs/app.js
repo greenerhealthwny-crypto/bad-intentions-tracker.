@@ -8,7 +8,7 @@
   const CONFIG = {
     startWeight: 168,
     goalWeight: 225,
-    weeklyTargetLb: 5,
+    weeklyTargetLb: 2, // pace needed for the July 8, 2027 goal date
     // 'YYYY-MM-DD'. null = first day that has data.
     startDate: '2026-10-04',
     // 'YYYY-MM-DD'. null = startDate + enough weeks to hit the goal at weeklyTargetLb.
